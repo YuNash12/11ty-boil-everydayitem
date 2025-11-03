@@ -1,7 +1,12 @@
 ---
+title: Everyday Carry 3 essentials
 layout: layout.liquid
-title: 11ty Boilerplate
 ---
 
-<h1>Yet Another 11ty <strong>Boilerplate</strong></h1>
-<img alt="pine" src="/images/pine.png" width="50" />
+<p class="lead">Three things I never leave home without.</p>
+
+<div class="grid">
+  {% itemCard "Wallet", "/items/wallet/", "/images/Wallet.jpg", "My wallet carries my ID + credit cards + around $50 in case of emergencies" %}
+  {% itemCard "Airpods", "/items/airpods/", "/images/Airpods.jpg", "Airpod pro 2s help me with advanced noise cancellation, since I can get overstimulated really easily in my day-to-day life." %}
+  {% itemCard "Keys", "/items/keys/", "/images/Keys.jpg", "Used to help me get my bike, open my dorm door, and unlock the RA resource room!" %}
+</div>
